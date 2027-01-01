@@ -16,12 +16,6 @@
   <img width="100%" alt="5 public repos, 0 stars received, 11 followers, 82 active days. Languages by featured project · JavaScript (Learning journal), TypeScript (DevMonitor), Rust (DevMonitor), Dart (AMFAYE Bites)" src="./assets/night-city/activity.svg">
 </picture></a></p>
 
-<p><picture>
-  <source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="./assets/night-city/projects-mobile.svg#still">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/night-city/projects.svg#still">
-  <source media="(max-width: 700px)" srcset="./assets/night-city/projects-mobile.svg">
-  <img width="100%" alt="Featured projects" src="./assets/night-city/projects.svg">
-</picture></p>
 
 
 
