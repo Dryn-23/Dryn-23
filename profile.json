@@ -1,0 +1,37 @@
+{
+  "login": "Dryn-23",
+  "name": "Edrian Garin",
+  "role": "Aspiring Full-Stack Developer",
+  "projects": [
+    {
+      "id": "bakery",
+      "title": "AMFAYE Bites",
+      "repository": "AMFAYE-Bites",
+      "label": "Web + mobile",
+      "description": "Customers order from the bakery online and track deliveries in real time. The web platform and Flutter app connect the POS, inventory, loyalty rewards and sales analytics.",
+      "stack": ["React", "Node.js", "Express", "Flutter", "Dart"]
+    },
+    {
+      "id": "monitor",
+      "title": "DevMonitor",
+      "repository": "DevMonitor",
+      "label": "In development",
+      "description": "A floating Windows dashboard for GitHub activity and AI coding assistant usage. It refreshes multiple accounts automatically and supports new provider integrations.",
+      "stack": ["Tauri 2", "React", "TypeScript", "Rust", "SQLite"]
+    },
+    {
+      "id": "journal",
+      "title": "To-Become-A-Better-Programmer",
+      "repository": "To-Become-A-Better-Programmer",
+      "label": "Ongoing learning",
+      "description": "I’m learning full-stack development without relying on vibe coding. I write and explain each part myself, from frontend interfaces to Node.js APIs and databases.",
+      "stack": ["JavaScript", "Node.js", "Frontend", "APIs", "Databases"]
+    }
+  ],
+  "projectLanguages": [
+    ["JavaScript", "Learning journal"],
+    ["TypeScript", "DevMonitor"],
+    ["Rust", "DevMonitor"],
+    ["Dart", "AMFAYE Bites"]
+  ]
+}

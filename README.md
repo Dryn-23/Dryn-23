@@ -1,22 +1,52 @@
+<!-- night-city:start -->
 
-<div align="center">
-  <img
-    src="./assets/Deal Hormat GIF.gif"
-    alt="DRYN-23 3D Gundam Animation"
-    width="70%"
-  />
-<!-- <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:102b14,100:39FF14&height=220&section=header&text=DRIYAHN.EXE&fontSize=54&fontColor=39FF14&animation=fadeIn&fontAlignY=35&desc=PLAYER%20ONE%20%7C%20DEVELOPER%20%7C%20BUG%20SUMMONER&descAlignY=57&descSize=16" width="100%" alt="Driyahn profile header"/>
+<p><a href="https://github.com/Dryn-23"><picture>
+  <source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="./assets/night-city/header-mobile.svg#still">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/night-city/header.svg#still">
+  <source media="(max-width: 700px)" srcset="./assets/night-city/header-mobile.svg">
+  <img width="100%" alt="Edrian Garin · Aspiring Full-Stack Developer · @Dryn-23" src="./assets/night-city/header.svg">
+</picture></a></p>
 
-<!-- <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2700&pause=1100&color=39FF14&center=true&vCenter=true&width=720&lines=%3E+Booting+Driyahn.exe...;%3E+Initializing+developer+environment...;%3E+Loading+bugs...+100%25;%3E+Player+1+has+joined+GitHub!;%3E+Compiling+dreams+into+reality...;%3E+PRESS+START+TO+EXPLORE" alt="Animated introduction"/> -->
-<!-- 
-<br/>
+<p><a href="https://github.com/Dryn-23?tab=overview"><picture>
+  <source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="./assets/night-city/city-mobile.svg#still">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/night-city/city.svg#still">
+  <source media="(max-width: 700px)" srcset="./assets/night-city/city-mobile.svg">
+  <img width="100%" alt="Night City · 892 contributions · Jan 2, 2026 – Jan 1, 2027. One building per day. Taller buildings mean more contributions. Dark tiles mark days without contributions." src="./assets/night-city/city.svg">
+</picture></a></p>
 
-<img src="https://img.shields.io/badge/PLAYER-Dryn--23-39FF14?style=for-the-badge&labelColor=050505" alt="Player"/>
-<img src="https://img.shields.io/badge/CLASS-Bug%20Summoner-FF004C?style=for-the-badge&labelColor=050505" alt="Class"/>
-<img src="https://img.shields.io/badge/REGION-PHILIPPINES-00E5FF?style=for-the-badge&labelColor=050505" alt="Region"/>
+<p><a href="https://github.com/Dryn-23?tab=repositories"><picture>
+  <source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="./assets/night-city/activity-mobile.svg#still">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/night-city/activity.svg#still">
+  <source media="(max-width: 700px)" srcset="./assets/night-city/activity-mobile.svg">
+  <img width="100%" alt="5 public repos, 0 stars received, 11 followers, 82 active days. Languages by featured project · JavaScript (Learning journal), TypeScript (DevMonitor), Rust (DevMonitor), Dart (AMFAYE Bites)" src="./assets/night-city/activity.svg">
+</picture></a></p>
 
-<br/><br/> -->
-<!-- 
-**`[ NEW GAME ]`** &nbsp; **`[ CONTINUE ]`** &nbsp; **`[ OPTIONS ]`** &nbsp; **`[ EXIT: DISABLED ]`** -->
+<p><picture>
+  <source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="./assets/night-city/projects-mobile.svg#still">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/night-city/projects.svg#still">
+  <source media="(max-width: 700px)" srcset="./assets/night-city/projects-mobile.svg">
+  <img width="100%" alt="Featured projects" src="./assets/night-city/projects.svg">
+</picture></p>
 
-</div>
+<p><picture>
+  <source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="./assets/night-city/bakery-mobile.svg#still">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/night-city/bakery.svg#still">
+  <source media="(max-width: 700px)" srcset="./assets/night-city/bakery-mobile.svg">
+  <img width="100%" alt="AMFAYE Bites · Private Project · Web + mobile. Customers order from the bakery online and track deliveries in real time. The web platform and Flutter app connect the POS, inventory, loyalty rewards and sales analytics. React, Node.js, Express, Flutter, Dart." src="./assets/night-city/bakery.svg">
+</picture></p>
+
+<p><picture>
+  <source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="./assets/night-city/monitor-mobile.svg#still">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/night-city/monitor.svg#still">
+  <source media="(max-width: 700px)" srcset="./assets/night-city/monitor-mobile.svg">
+  <img width="100%" alt="DevMonitor · Private Project · In development. A floating Windows dashboard for GitHub activity and AI coding assistant usage. It refreshes multiple accounts automatically and supports new provider integrations. Tauri 2, React, TypeScript, Rust, SQLite." src="./assets/night-city/monitor.svg">
+</picture></p>
+
+<p><picture>
+  <source media="(max-width: 700px) and (prefers-reduced-motion: reduce)" srcset="./assets/night-city/journal-mobile.svg#still">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/night-city/journal.svg#still">
+  <source media="(max-width: 700px)" srcset="./assets/night-city/journal-mobile.svg">
+  <img width="100%" alt="To-Become-A-Better-Programmer · Private Project · Ongoing learning. I’m learning full-stack development without relying on vibe coding. I write and explain each part myself, from frontend interfaces to Node.js APIs and databases. JavaScript, Node.js, Frontend, APIs, Databases." src="./assets/night-city/journal.svg">
+</picture></p>
+
+<!-- night-city:end -->

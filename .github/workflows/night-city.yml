@@ -1,0 +1,41 @@
+name: Refresh Night City
+
+on:
+  schedule:
+    - cron: "17 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: night-city
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6.1.0
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6.5.0
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - name: Read public GitHub data and render both layouts
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/generate.mjs --graphql
+      - name: Check calendar, markup, links and SVGs
+        run: |
+          node --test
+          python3 -c "from pathlib import Path; from xml.etree import ElementTree as ET; [ET.parse(p) for p in Path('assets/night-city').glob('*.svg')]"
+      - name: Commit only the generated profile
+        run: |
+          git add -- README.md preview.html assets/night-city
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh Night City profile"
+          git push

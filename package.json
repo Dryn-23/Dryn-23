@@ -1,0 +1,13 @@
+{
+  "name": "dryn-23-night-city",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "refresh": "node scripts/generate.mjs --graphql",
+    "refresh:public": "node scripts/generate.mjs --public",
+    "render": "node scripts/generate.mjs",
+    "test": "node --test",
+    "verify:github": "node scripts/verify-github.mjs"
+  }
+}
